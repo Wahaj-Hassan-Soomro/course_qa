@@ -1,0 +1,5 @@
+Supervised learning trains a model on labelled examples. Classification predicts categories and regression predicts numbers.
+
+Clustering is unsupervised learning. It groups similar records without labels, for example with k-means.
+
+Overfitting happens when a model memorises the training data and performs poorly on new data. Cross-validation helps detect overfitting.

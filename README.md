@@ -1,5 +1,5 @@
 # Course Q&A assistant
-Author: Muhammad Arslan
+Author: Wahaj Hassan Soomro
 
 Run: python ask.py
 
